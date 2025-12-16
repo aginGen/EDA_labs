@@ -1,0 +1,12 @@
+pandas
+numpy<2.0.0
+scikit-learn
+joblib
+imbalanced-learn
+flask<3.0.0
+werkzeug<3.0.0
+waitress
+explainerdashboard==0.4.7
+dash-bootstrap-components==1.0.3
+plotly==5.24.1
+shap==0.44.1
